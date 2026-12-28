@@ -6,6 +6,7 @@ Create a folder such as `ROMs` in internal storage. Give each system its own sub
 
 | System | Example folder | Bundled emulator |
 | --- | --- | --- |
+| PlayStation Portable | PSP | PPSSPP |
 | Atari 2600 | Atari 2600 | 2600.emu |
 | Atari Lynx | Lynx | Lynx.emu |
 | Game Boy / Game Boy Color | GB / GBC | GBC.emu |
