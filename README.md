@@ -1,4 +1,10 @@
-# Rumo Lite · Android firmware for Allwinner H700 handhelds
+# Rumo Lite 1.0.0 Demonstrate
+
+**Android 15 for Allwinner H700 handhelds** · Tested on the Anbernic RG35XX H.
+
+This edition uses the unofficial LineageOS 22.1 build `22.1-20250104-UNOFFICIAL-35xxsp` (`AP4A.241205.013`). Rumo Lite is an independent community project. Future releases will move away from LineageOS. Our next target is an AOSP-based Generic System Image (GSI) for handhelds.
+
+> The [recovered source kit](BUILD.md) is partial. Matching kernel sources and some third-party redistribution terms remain unverified.
 
 **Rumo Lite** boots from microSD directly into **LumaDeck Lite**, a controller-first launcher for Anbernic’s H700 family. It runs Android 15 based on LineageOS 22.1 and brings your ROM folders and Android apps together in one library.
 
